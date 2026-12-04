@@ -27,8 +27,7 @@ setup(
             'tf_dynamic = 4_transform.tf_dynamic:main',
             'tf_listener = 4_transform.tf_listener:main',
             'tf_static = 4_transform.tf_static:main',
-            'tf_listener_2 = 4_transform.tf_listener_2:main',
-            'tf_listener_2 = 4_transform.tf_listener_2:main',
+            'lidar_coordinate_receiver = 4_transform.lidar_coordinate_receiver:main',
             'lidar_mapper = 4_transform.lidar_mapper:main',
 
         ],
