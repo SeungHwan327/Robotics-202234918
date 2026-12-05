@@ -3,6 +3,7 @@ import os
 from launch import LaunchDescription
 from launch.actions import ExecuteProcess, IncludeLaunchDescription, SetEnvironmentVariable
 from launch.launch_description_sources import PythonLaunchDescriptionSource
+from launch_ros.actions import Node
 from launch_ros.substitutions import FindPackageShare
 from launch.substitutions import PathJoinSubstitution
 
@@ -24,6 +25,16 @@ def generate_launch_description():
                 'my_world_edit.launch.py'
             ])
         )
+    )
+
+    robot_localization_node = Node(
+        package='robot_localization',
+        executable='ekf_node',
+        name='ekf_filter_node',
+        output='screen',
+        parameters=[PathJoinSubstitution([
+            FindPackageShare('8_custom_config'), 'config', 'ekf.yaml'
+        ])],
     )
 
     # 3. SLAM Toolbox
@@ -61,6 +72,7 @@ def generate_launch_description():
     return LaunchDescription([
         set_model,
         gazebo,
+        robot_localization_node,
         slam_toolbox,
         rviz,
         navigate,

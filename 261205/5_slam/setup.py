@@ -9,8 +9,8 @@ setup(
     data_files=[
         ('share/ament_index/resource_index/packages',
             ['resource/' + package_name]),
-        ('share/' + package_name + ['package.xml']),
-        ('share/' + package_name, '/launch',
+        ('share/' + package_name, ['package.xml']),
+        ('share/' + package_name + '/launch',
                     ['launch/my_slam.launch.py']),
     ],
     install_requires=['setuptools'],
@@ -26,7 +26,7 @@ setup(
     },
     entry_points={
         'console_scripts': [
-            'random_motion = 4_transform.random_motion:main',
+            'random_motion = 5_slam.random_motion:main',
         ],
     },
 )

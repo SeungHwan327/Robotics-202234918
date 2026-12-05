@@ -59,8 +59,8 @@ def generate_launch_description():
     )
 
     bridge_params = os.path.join(
-        get_package_share_directory('turtlebot3_gazebo'),
-        'params',
+        get_package_share_directory('8_custom_config'),
+        'config',
         model_folder+'_bridge.yaml'
     )
 

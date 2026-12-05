@@ -1,6 +1,7 @@
 ekf_filter_node:
   ros__parameters:
     # 1. 시스템 기본 주기 설정
+    use_sim_time: true
     frequency: 30.0
     sensor_timeout: 0.1
     two_d_mode: true
