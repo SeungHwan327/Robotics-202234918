@@ -1,0 +1,4 @@
+/opt/ros/jazzy/share/turtlebot3_gazebo/models/turtlebot3_burger/model.sdf
+
+cp /opt/ros/jazzy/share/robot_localization/params/ekf.yaml config/
+
